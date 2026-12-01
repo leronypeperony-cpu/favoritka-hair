@@ -1,0 +1,882 @@
+<!DOCTYPE html><html lang="ru"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Фаворитка — наращивание волос в Москве</title>
+  <meta name="description" content="Бесплатный расчет стоимости и подбор волос по фото за 10 минут в студии «Фаворитка», Москва.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Фаворитка — наращивание волос в Москве">
+  <meta property="og:description" content="Бесплатный расчет стоимости и подбор волос по фото за 10 минут. Напишите удобным способом.">
+    <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Фаворитка — наращивание волос в Москве">
+  <meta name="twitter:description" content="Бесплатный расчет стоимости и подбор волос по фото за 10 минут.">
+    
+  <style>
+    :root {
+      --cream: #fbf7f3;
+      --paper: #fffdfb;
+      --blush: #f1d9d5;
+      --blush-light: #f8e9e5;
+      --rose: #a85e63;
+      --rose-dark: #7e3f46;
+      --brown: #493432;
+      --muted: #806f6d;
+      --line: #eadbd6;
+      --shadow: 0 18px 48px rgba(94, 61, 57, .10);
+      --radius: 22px;
+      --font: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      color: var(--brown);
+      background: var(--cream);
+      font-family: var(--font);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid #b77b7e;
+      outline-offset: 4px;
+    }
+
+    .page {
+      width: min(100%, 760px);
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    .hero {
+      display: grid;
+      gap: 24px;
+      padding: 10px 0 30px;
+    }
+
+    .hero-copy {
+      order: 1;
+    }
+
+    .hero-media {
+      order: 0;
+      position: relative;
+      overflow: hidden;
+      min-height: 290px;
+      border-radius: 28px;
+      background: var(--blush);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 290px;
+      object-fit: cover;
+      object-position: 69% center;
+    }
+
+    .brand-mark {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 2px 0 28px;
+    }
+
+    .brand-mark img {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 8px 20px rgba(94, 61, 57, .16);
+    }
+
+    .brand-name {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--rose-dark);
+    }
+
+    .brand-place {
+      display: block;
+      margin-top: 3px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    h1, h2, p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 580px;
+      margin-bottom: 15px;
+      font-size: clamp(32px, 8vw, 58px);
+      line-height: 1.03;
+      letter-spacing: -.045em;
+      font-weight: 760;
+    }
+
+    .offer {
+      max-width: 590px;
+      margin-bottom: 15px;
+      color: var(--rose-dark);
+      font-size: clamp(19px, 4.8vw, 26px);
+      line-height: 1.2;
+      font-weight: 650;
+    }
+
+    .intro {
+      max-width: 560px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .section {
+      padding: 30px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-kicker {
+      margin-bottom: 8px;
+      color: var(--rose);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      font-size: clamp(25px, 6vw, 37px);
+      line-height: 1.08;
+      letter-spacing: -.035em;
+    }
+
+    .section-lead {
+      max-width: 580px;
+      margin-bottom: 20px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .actions {
+      display: grid;
+      gap: 10px;
+    }
+
+    .action {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      width: 100%;
+      min-height: 62px;
+      padding: 13px 16px;
+      border: 1px solid transparent;
+      border-radius: 17px;
+      color: #fff;
+      background: var(--rose);
+      box-shadow: 0 9px 20px rgba(168, 94, 99, .16);
+      transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+    }
+
+    .action:hover {
+      background: var(--rose-dark);
+      box-shadow: 0 13px 26px rgba(126, 63, 70, .2);
+      transform: translateY(-2px);
+    }
+
+    .action:active {
+      transform: translateY(1px) scale(.99);
+    }
+
+    .action.secondary {
+      color: var(--brown);
+      background: var(--paper);
+      border-color: var(--line);
+      box-shadow: 0 8px 20px rgba(94, 61, 57, .06);
+    }
+
+    .action.secondary:hover {
+      color: var(--rose-dark);
+      background: var(--blush-light);
+      border-color: var(--blush);
+    }
+
+    .icon {
+      display: grid;
+      flex: 0 0 34px;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      color: currentColor;
+      background: rgba(255, 255, 255, .18);
+    }
+
+    .secondary .icon {
+      background: var(--blush-light);
+    }
+
+    .icon svg {
+      width: 19px;
+      height: 19px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .action-copy {
+      display: grid;
+      gap: 2px;
+      text-align: left;
+    }
+
+    .action-title {
+      font-size: 15px;
+      font-weight: 750;
+    }
+
+    .action-note {
+      color: rgba(255,255,255,.78);
+      font-size: 11px;
+    }
+
+    .secondary .action-note {
+      color: var(--muted);
+    }
+
+    .micro-note {
+      margin: 12px 2px 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .special-offers {
+      padding-top: 34px;
+      padding-bottom: 34px;
+    }
+
+    .offers-grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .offer-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid rgba(234, 219, 214, .9);
+      border-radius: var(--radius);
+      background: #fff;
+      box-shadow: 0 14px 32px rgba(94, 61, 57, .09);
+    }
+
+    .offer-card.is-current {
+      border-color: #e2babe;
+      box-shadow: 0 18px 40px rgba(168, 94, 99, .16);
+    }
+
+    .offer-image {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      padding: 0;
+      background: var(--blush-light);
+      object-fit: contain;
+    }
+
+    .offer-card-content {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 20px;
+    }
+
+    .offer-card h3 {
+      margin: 0 0 9px;
+      color: var(--brown);
+      font-size: 19px;
+      line-height: 1.18;
+      letter-spacing: -.02em;
+    }
+
+    .offer-card p {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .offer-card .offer-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      margin-top: auto;
+      padding: 10px 15px;
+      border-radius: 13px;
+      color: #fff;
+      background: var(--rose);
+      box-shadow: 0 8px 18px rgba(168, 94, 99, .16);
+      font-size: 13px;
+      font-weight: 750;
+      line-height: 1.2;
+      text-align: center;
+      transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+    }
+
+    .offer-card .offer-cta:hover {
+      background: var(--rose-dark);
+      box-shadow: 0 11px 22px rgba(126, 63, 70, .18);
+      transform: translateY(-2px);
+    }
+
+    .problem-solution {
+      display: grid;
+      gap: 16px;
+    }
+
+    .problem,
+    .solution {
+      padding: 22px;
+      border-radius: var(--radius);
+    }
+
+    .problem {
+      background: var(--blush-light);
+    }
+
+    .solution {
+      color: #fff;
+      background: var(--brown);
+    }
+
+    .problem strong,
+    .solution strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    .problem p,
+    .solution p {
+      margin-bottom: 0;
+      font-size: 14px;
+    }
+
+    .solution p {
+      color: #f7e9e5;
+    }
+
+    .steps {
+      display: grid;
+      gap: 0;
+    }
+
+    .step {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 14px;
+      padding: 17px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .step:last-child {
+      border-bottom: 0;
+    }
+
+    .step-number {
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      color: var(--rose-dark);
+      background: var(--blush);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .step h3 {
+      margin: 1px 0 4px;
+      font-size: 16px;
+    }
+
+    .step p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .social-grid {
+      display: grid;
+      gap: 10px;
+    }
+
+    .faq {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .faq:first-of-type {
+      border-top: 1px solid var(--line);
+    }
+
+    summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 17px 0;
+      cursor: pointer;
+      list-style: none;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      flex: 0 0 auto;
+      color: var(--rose);
+      font-size: 23px;
+      font-weight: 400;
+      line-height: 1;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      max-width: 620px;
+      padding: 0 38px 17px 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer {
+      padding: 30px 0 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-main {
+      display: grid;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .footer-main strong {
+      color: var(--brown);
+      font-size: 15px;
+    }
+
+    .disclaimer {
+      margin: 0;
+      color: #a3918e;
+      font-size: 11px;
+      line-height: 1.45;
+    }
+
+    @media (min-width: 620px) {
+      .page {
+        padding: 28px 28px 18px;
+      }
+
+      .hero {
+        grid-template-columns: 1.03fr .97fr;
+        align-items: center;
+        gap: 34px;
+        min-height: 570px;
+        padding: 10px 0 42px;
+      }
+
+      .hero-copy {
+        order: 0;
+      }
+
+      .hero-media {
+        order: 1;
+        min-height: 520px;
+      }
+
+      .hero-media img {
+        min-height: 520px;
+      }
+
+      .actions {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .action:first-child {
+        grid-column: span 2;
+      }
+
+      .offers-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        align-items: stretch;
+      }
+
+      .offer-card-content {
+        padding: 18px;
+      }
+
+      .offer-card h3 {
+        font-size: 17px;
+      }
+
+      .offer-card p {
+        font-size: 13px;
+      }
+
+      .offer-card .offer-cta {
+        width: 100%;
+        font-size: 12px;
+      }
+
+      .problem-solution {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .social-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .social-grid > .action {
+        grid-column: auto;
+        min-width: 0;
+      }
+    }
+
+    @media (max-width: 619px) {
+      .offers-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .offer-card {
+        max-width: 100%;
+      }
+
+      .offer-card .offer-cta {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Что нужно отправить для расчета?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Пришлите фото ваших волос при дневном свете и напишите желаемую длину. Мастер подберет объем, тип капсул и назовет точную цену."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Сколько времени занимает консультация?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Предварительный расчет стоимости и подбор волос по фото занимают около 10 минут."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Можно ли написать без VPN?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Да. Для связи без зависимости от VPN выберите ВКонтакте или MAX. WhatsApp также доступен по ссылке."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Где находится студия?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Студия находится в Москве по адресу: ул. Дегунинская, 1, корпус 2."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "В какое время можно обратиться?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Режим работы студии: 10:00 - 18:00."
+        }
+      }
+    ]
+  }
+  </script>
+<link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+<link rel="manifest" href="favicon/site.webmanifest">
+</head>
+
+<body>
+  <main class="page">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="brand-mark">
+          <img src="https://sun9-85.vkuserphoto.ru/s/v1/ig2/9Td0TZ1_47mW0BY9jW5OJX13nEKBHKG6Z1iyKQAZrVFsFkPKR6Ruj7dVigNcK7x9qTRclVsxLWyDKeApbpD74wyb.jpg?quality=95&amp;as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1024x1024&amp;from=bu&amp;u=YkAQsHH6wufWtAlRVpVQ57w9gyhp1qTuxtwowltyfPE&amp;cs=1024x0" alt="Знак студии «Фаворитка»">
+          <div>
+            <div class="brand-name">Фаворитка</div>
+            <span class="brand-place">Студия наращивания волос · Москва</span>
+          </div>
+        </div>
+
+        <h1 id="hero-title">Студия наращивания волос «Фаворитка»</h1>
+        <p class="offer">Бесплатный расчет стоимости и подбор волос по фото</p>
+        <p class="intro">Безопасное итальянское и испанское наращивание натуральных волос. Невидимые микрокапсулы, точное попадание в оттенок и естественный объем без вреда для волос.</p>
+      </div>
+
+      <div class="hero-media">
+        <img src="https://sun9-81.vkuserphoto.ru/s/v1/ig2/UG3k5aT6FfMASOfjG79d-rtE2QxVt_jC9R9KLperE60eMTyoYQOQB7DanKNHR6cq6T0Lytt-n91_w9ESt_TLGbTV.jpg?quality=95&amp;as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1280x1707,1440x1920,1920x2560&amp;from=bu&amp;u=nGSF0Sne4rKBpEFwZ7B9r3kuFP0BeFsu_jwOj3LGpjA&amp;cs=1920x0" alt="Длинные ухоженные волосы в интерьере студии наращивания">
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="steps-title">
+      <div class="section-kicker">Быстрый старт</div>
+      <h2 id="steps-title">Три простых шага для расчета</h2>
+      <div class="steps">
+        <div class="step">
+          <span class="step-number">1</span>
+          <div>
+            <h3>Сделайте фото</h3>
+            <p>При дневном свете, чтобы мастер увидел длину и объем волос.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-number">2</span>
+          <div>
+            <h3>Напишите желаемую длину</h3>
+            <p>Можно описать словами или прислать пример результата.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="step-number">3</span>
+          <div>
+            <h3>Получите подбор и цену</h3>
+            <p>Мастер предложит подходящий объем и тип капсул примерно за 10 минут.</p>
+          </div>
+        </div>
+      </div>
+    </section><section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="section-kicker">Онлайн-консультация</div>
+      <h2 id="contact-title">Выберите удобный мессенджер</h2>
+      <p class="section-lead">Напишите мастеру — расчет начинается с фото и желаемой длины.</p>
+
+      <div class="actions">
+        <a class="action" data-cta="" href="https://vk.ru/dasha.efimova97" target="_blank" rel="noopener noreferrer" aria-label="Написать во ВКонтакте">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 7.5c.3 5.8 3.2 9 8.1 9h.3v-3.3c1.8.2 3.2 1.5 3.8 3.3H20c-.5-2.2-2-3.7-3.4-4.4 1.2-.8 2.5-2.2 2.8-4.1h-3.5c-.5 1.9-2 3.5-3.5 3.7V8H9v6.5c-1.6-.4-3.3-2.1-3.5-7H4Z"></path></svg>
+          </span>
+          <span class="action-copy">
+            <span class="action-title">Написать во ВКонтакте</span>
+            <span class="action-note">Быстрый ответ и расчет по фото</span>
+          </span>
+        </a>
+
+        <a class="action" data-cta="" href="https://max.ru/u/f9LHodD0cOKxVGu9Qr4egV0KvtJoKn0pm4NN_5VmCS1InSaJ9US4QAvLKDQ" target="_blank" rel="noopener noreferrer" aria-label="Открыть MAX и найти студию по номеру">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 5.5h14v10H9l-4 3v-13Z"></path><path d="M8 9h8M8 12h5"></path></svg>
+          </span>
+          <span class="action-copy">
+            <span class="action-title">Написать в MAX</span>
+            <span class="action-note">Открывается без VPN · ответ за 10 минут</span>
+          </span>
+        </a>
+
+        <a class="action" data-cta="" href="https://wa.me/79256064241" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M19.5 11.4a7.5 7.5 0 0 1-11.2 6.5L4.5 19l1.2-3.6A7.5 7.5 0 1 1 19.5 11.4Z"></path><path d="M9 8.5c.2-.4.4-.4.7-.4h.4c.2 0 .3.1.4.4l.5 1.1c.1.2.1.4-.1.6l-.5.5c.5 1 1.2 1.7 2.2 2.2l.5-.5c.2-.2.4-.2.6-.1l1.1.5c.3.1.4.3.4.5 0 .5-.2 1-.6 1.2-.4.3-1 .2-1.5 0-2.1-.8-3.7-2.3-4.5-4.4-.2-.5-.2-1.1 0-1.6Z"></path></svg>
+          </span>
+          <span class="action-copy">
+            <span class="action-title">Написать в WhatsApp</span>
+            <span class="action-note">Отправьте фото волос в чат</span>
+          </span>
+        </a>
+
+        <a class="action secondary" data-cta="" href="https://t.me/DEfimova13" target="_blank" rel="noopener noreferrer" aria-label="Написать в Telegram">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="m20 4-3 15-5.1-4.1-2.7 2.6.3-4.1L17 7l-9.7 5.1L4 11l16-7Z"></path><path d="m11.9 14.9 2.2-2.2"></path></svg>
+          </span>
+          <span class="action-copy">
+            <span class="action-title">Написать в Telegram</span>
+            <span class="action-note">Для связи с включенным VPN</span>
+          </span>
+        </a>
+
+        <a class="action secondary" href="tel:[НОМЕР_ТЕЛЕФОНА]" aria-label="Позвонить в студию по номеру плюс семь 925 606 42 41">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M7.2 4.5 9.5 4l1.5 4-1.8 1.4a13.5 13.5 0 0 0 5.4 5.4l1.4-1.8 4 1.5-.5 2.3c-.3 1.3-1.5 2.2-2.8 2-6.4-1-11.5-6.1-12.5-12.5-.2-1.3.7-2.5 2-2.8Z"></path></svg>
+          </span>
+          <span class="action-copy">
+            <span class="action-title">Позвонить в студию</span>
+            <span class="action-note">+7 (925) 606-42-41</span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section special-offers" aria-labelledby="offers-title">
+      <div class="section-kicker">Спецпредложения</div>
+      <h2 id="offers-title">Акции студии</h2>
+      <p class="section-lead">Выберите подходящий бонус и назовите мастеру промокод при расчете стоимости.</p>
+
+      <div class="offers-grid">
+        <article class="offer-card is-current">
+          <img class="offer-image" src="https://sun9-48.vkuserphoto.ru/s/v1/ig2/WdpgNMl2iZZNbEumow3AAwrAhWrOyJ3dpzQ0JZCHG12j9tzLsGmLRq3qVBrC8vPVwoP0ZZd8aU-7LYu2f_LA584x.jpg?quality=95&amp;as=32x18,48x27,72x40,108x60,160x89,240x134,360x201,480x268,540x301,640x357,720x402,1080x603,1280x714,1376x768&amp;from=bu&amp;u=30gZgOA1z9MV9Vc5SZnSeRJQY4KfJnJTSp9d7toskOo&amp;cs=1376x0" alt="Новогодний баннер со скидкой 15% на работу мастера по промокоду НОВЫЙГОД">
+          <div class="offer-card-content">
+            <h3>Новогодняя скидка −15%</h3>
+            <p>На работу мастера по промокоду НОВЫЙГОД. Действует до 31 декабря.</p>
+            <a class="offer-cta" data-cta="" href="#contact">Забрать скидку −15%</a>
+          </div>
+        </article>
+
+        <article class="offer-card">
+          <img class="offer-image" src="assets/images/attachment-1.jpg" alt="Баннер со скидкой 10% при первом посещении студии по промокоду ЯНДЕКС10">
+          <div class="offer-card-content">
+            <h3>Скидка 10% при первом визите</h3>
+            <p>На работу мастера по промокоду ЯНДЕКС10 при первом посещении студии.</p>
+            <a class="offer-cta" data-cta="" href="#contact">Забрать скидку 10%</a>
+          </div>
+        </article>
+
+        <article class="offer-card">
+          <img class="offer-image" src="assets/images/attachment-3.jpg" alt="Баннер со скидкой 10% для клиентки и ее подруги">
+          <div class="offer-card-content">
+            <h3>Скидка 10% вам и подруге</h3>
+            <p>Приходите на наращивание вместе и получите скидку 10% на работу мастера для каждой из вас.</p>
+            <a class="offer-cta" data-cta="" href="#contact">Записаться с подругой</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    
+
+    <section class="section" aria-labelledby="portfolio-title">
+      <div class="section-kicker">Наше портфолио</div>
+      <h2 id="portfolio-title">Примеры работ «до» и «после»</h2>
+      <p class="section-lead">Здесь — несколько примеров преображений. Больше фото и видео работ смотрите в Telegram-канале и Instagram*.</p>
+
+      <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 22px;">
+        <figure style="margin:0;overflow:hidden;border-radius:18px;background:var(--blush-light);box-shadow:0 10px 24px rgba(94,61,57,.08);">
+          <img src="assets/images/attachment-4.png" alt="Преображение длинных светло-русых волос до и после наращивания" style="display:block;width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;">
+        </figure>
+        <figure style="margin:0;overflow:hidden;border-radius:18px;background:var(--blush-light);box-shadow:0 10px 24px rgba(94,61,57,.08);">
+          <img src="assets/images/attachment-5.png" alt="Преображение светлых волос до и после наращивания" style="display:block;width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;">
+        </figure>
+        <figure style="margin:0;overflow:hidden;border-radius:18px;background:var(--blush-light);box-shadow:0 10px 24px rgba(94,61,57,.08);">
+          <img src="assets/images/attachment-6.png" alt="Преображение темных волос до и после наращивания" style="display:block;width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;">
+        </figure>
+        <figure style="margin:0;overflow:hidden;border-radius:18px;background:var(--blush-light);box-shadow:0 10px 24px rgba(94,61,57,.08);">
+          <img src="assets/images/attachment-7.jpg" alt="Преображение русых волос до и после наращивания" style="display:block;width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;">
+        </figure>
+      </div>
+
+      <div class="social-grid">
+        <a class="action secondary" href="https://t.me/favoritka_beaty_salon" target="_blank" rel="noopener noreferrer" aria-label="Открыть Telegram-канал" style="grid-column:auto;">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="m20 4-3 15-5.1-4.1-2.7 2.6.3-4.1L17 7l-9.7 5.1L4 11l16-7Z"></path></svg>
+          </span>
+          <span class="action-copy">
+            <span class="action-title">Telegram-канал</span>
+            <span class="action-note">Больше фото, видео и советы по уходу</span>
+          </span>
+        </a>
+        <a class="action secondary" href="https://www.instagram.com/dary_favoritka?exln=Z21yYzJtMGxrYXho" target="_blank" rel="noopener noreferrer" aria-label="Открыть Instagram" style="grid-column:auto;">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"></rect><circle cx="12" cy="12" r="3.5"></circle><path d="M17.5 6.7h.01"></path></svg>
+          </span>
+          <span class="action-copy">
+            <span class="action-title">Instagram*</span>
+            <span class="action-note">Больше фото работ и преображений</span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title">
+      <div class="section-kicker">Полезно знать</div>
+      <h2 id="faq-title">Частые вопросы</h2>
+
+      <details class="faq">
+        <summary>Сколько стоит наращивание волос?</summary>
+        <div class="faq-answer">Итоговая стоимость зависит от длины, густоты ваших волос и выбранного объема (обычно требуется от 150 до 250 капсул). Чтобы не гадать по прайсу, пришлите нам 2–3 фото ваших волос сзади и сбоку при дневном свете — мастер за 10 минут подберет объем и назовет точную сумму «под ключ» (волосы + работа).</div>
+      </details>
+
+      <details class="faq">
+        <summary>Не вредит ли наращивание волосам?</summary>
+        <div class="faq-answer" style="font-size: 14px;">&nbsp;При соблюдении технологии и своевременной коррекции процедура безопасна. Мы подбираем размер и вес капсул строго под толщину и состояние ваших прядей (делаем стандартные, микро- и нанокапсулы), чтобы не перегружать корни, а также даем подробную памятку по домашнему уходу.</div>
+      </details>
+
+      <details class="faq" style="font-size: 12px;">
+        <summary style="font-size: 15px;">Какое наращивание лучше выбрать: итальянское горячее или испанское холодное?</summary>
+        <div class="faq-answer">Обе техники дают естественный результат, но подбираются индивидуально под структуру и состояние ваших волос:
+          <ul>
+            <li><strong>Итальянское горячее (капсульное)</strong> — самый популярный и универсальный вариант. Пряди крепятся на микрокапсулы из итальянского тугоплавкого кератина. Капсулы получаются крошечными, плоскими и практически не ощущаются — отлично подходят для большинства типов волос, в том числе тонких и средней густоты.</li>
+            <li><strong>Испанское холодное</strong> — выполняется без нагрева с помощью специального ювелирного клея. Этот метод чаще выбирают для ослабленных, сильно осветленных волос или в тех случаях, когда хочется наносить маски и масляный уход на корни волос.</li>
+          </ul>
+          Пришлите мастеру фото своих волос или запишитесь на бесплатную 10-минутную консультацию в студии — мы оценим густоту корней и порекомендуем технику, с которой вам будет максимально комфортно.
+        </div>
+      </details>
+
+      <details class="faq">
+        <summary style="font-size: 15px;">Какие волосы вы используете? Можно ли прийти со своими?</summary>
+        <div class="faq-answer" style="font-size: 12px;">В наличии большой выбор натуральных славянских волос разных оттенков, структур (прямые, легкая волна) и длин от 40 до 80 см — подбираем срез индивидуально под ваш цвет и текстуру. Если у вас уже есть свой срез или волосы с прошлого наращивания, мы также можем выполнить только работу (капсулирование и постановку).</div>
+      </details>
+
+      <details class="faq">
+        <summary>Где находится студия и как к вам добраться?</summary>
+        <div class="faq-answer" style="font-size: 12px;">Мы находимся в Москве в пешей доступности от <strong>метро «Селигерская»</strong> по адресу: <strong>ул. Дегунинская, д.1, к. 2</strong> (706 кабинет).<br><br>Чтобы вы легко нашли вход без долгих поисков, в нашей карточке на <strong>Яндекс Картах</strong> есть пошаговая инструкция с ориентирами, а также можно сразу построить удобный маршрут пешком или на авто.</div>
+      </details>
+    </section>
+
+    <footer>
+      <div class="footer-main">
+        <strong>Студия наращивания волос «Фаворитка»</strong>
+        <span>г. Москва, ул. Дегунинская, 1, корпус 2</span>
+        <span>Режим работы: 10:00 - 18:00</span>
+      </div>
+      <p class="disclaimer">*Instagram принадлежит компании Meta, признанной экстремистской организацией и запрещенной на территории РФ</p>
+    </footer>
+  </main>
+</body></html>
